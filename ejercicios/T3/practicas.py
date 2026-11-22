@@ -178,7 +178,7 @@ def solucion_c10():
 
 
 # ---------------------------------------------------------------------
-# C.11 Reto de Examen: Gestión de entradas de cine (Parcial 2024/2025)
+# C.11 Reto de Examen: Gestión de entradas de cine
 # 1. Pide la edad validando que esté entre 0 y 120 con un bucle while.
 # 2. Clasifica la tarifa:
 #    - < 12 años: Infantil (5 €)
