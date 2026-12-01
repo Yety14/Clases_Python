@@ -7,6 +7,6 @@ def saludar(nombre,apellido):
 
     :return: el saludo, como cadena.
     """
-    return "Hola " + nombre
+    return "Hola " + nombre + apellido
 
 help(saludar)
